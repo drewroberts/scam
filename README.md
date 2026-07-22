@@ -1,0 +1,2 @@
+# scam
+art of scam
